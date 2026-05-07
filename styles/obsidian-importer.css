@@ -1,0 +1,352 @@
+/* =========================================================================
+ * Obsidian Vault Importer — styles
+ * Class prefix: oi-
+ * ========================================================================= */
+
+/* Wizard wrapper */
+.oi-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+  font-family: var(--font-primary, inherit);
+}
+
+.oi-step-title {
+  margin: 0 0 0.5em 0;
+  font-size: 1.15em;
+  font-weight: 600;
+  border-bottom: 1px solid var(--color-border-light-2, #999);
+  padding-bottom: 0.4em;
+}
+
+/* Sidebar button */
+.oi-sidebar-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.3em 0.7em;
+  margin-left: 0.3em;
+  background: var(--color-bg-btn, #1f1f1f);
+  border: 1px solid var(--color-border-light-2, #999);
+  color: var(--color-text-light-primary, inherit);
+  cursor: pointer;
+  border-radius: 3px;
+  font-size: 0.9em;
+}
+.oi-sidebar-btn:hover {
+  background: var(--color-shadow-primary, rgba(0,0,0,0.5));
+}
+
+/* Form sections */
+.oi-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+
+.oi-section-label {
+  font-weight: 600;
+  margin-top: 0.4em;
+}
+
+.oi-instructions {
+  font-size: 0.9em;
+  font-style: italic;
+  opacity: 0.85;
+  margin: 0 0 0.5em 0;
+}
+
+.oi-tip {
+  font-size: 0.85em;
+  opacity: 0.75;
+  background: rgba(255, 220, 100, 0.08);
+  border-left: 3px solid #c9a73a;
+  padding: 0.4em 0.7em;
+  margin: 0.4em 0;
+  border-radius: 2px;
+}
+
+/* Vault scan summary */
+.oi-vault-summary {
+  background: rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--color-border-light-2, #999);
+  border-radius: 4px;
+  padding: 0.6em 0.8em;
+  font-size: 0.95em;
+}
+.oi-vault-summary .oi-vault-name {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+.oi-vault-summary .oi-vault-totals {
+  margin-top: 0.3em;
+  font-size: 0.9em;
+}
+
+/* Folder table */
+.oi-folder-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+  max-height: 260px;
+  display: block;
+  overflow-y: auto;
+}
+.oi-folder-table thead th {
+  background: rgba(0, 0, 0, 0.15);
+  padding: 0.35em 0.5em;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.85em;
+  border-bottom: 1px solid var(--color-border-light-2, #999);
+  position: sticky;
+  top: 0;
+}
+.oi-folder-table tbody td {
+  padding: 0.3em 0.5em;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+.oi-folder-table .oi-col-num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  width: 4em;
+}
+.oi-folder-table .oi-col-check {
+  width: 2em;
+  text-align: center;
+}
+
+/* Buttons / footer */
+.oi-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5em;
+  margin-top: 0.6em;
+  padding-top: 0.6em;
+  border-top: 1px solid var(--color-border-light-2, #999);
+}
+.oi-btn-primary,
+.oi-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.4em 0.9em;
+  cursor: pointer;
+  border-radius: 3px;
+  border: 1px solid var(--color-border-light-2, #999);
+  font-weight: 500;
+}
+.oi-btn-primary {
+  background: var(--color-bg-btn-action, #4a6741);
+  color: #fff;
+}
+.oi-btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.oi-btn-secondary {
+  background: transparent;
+}
+
+/* Progress bar */
+.oi-progress-wrap {
+  width: 100%;
+  height: 14px;
+  background: rgba(0, 0, 0, 0.15);
+  border-radius: 7px;
+  overflow: hidden;
+  margin: 0.3em 0;
+}
+.oi-progress-bar {
+  height: 100%;
+  background: linear-gradient(90deg, #4a8a4a, #6cba6c);
+  transition: width 0.2s ease-out;
+}
+.oi-progress-label {
+  font-size: 0.85em;
+  text-align: center;
+  opacity: 0.8;
+}
+
+/* Result summary */
+.oi-result-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin: 0.5em 0;
+}
+.oi-result-badge {
+  background: rgba(0, 0, 0, 0.1);
+  padding: 0.3em 0.7em;
+  border-radius: 12px;
+  font-size: 0.85em;
+}
+.oi-result-badge.oi-ok      { background: rgba(80, 160, 80, 0.2); }
+.oi-result-badge.oi-updated { background: rgba(80, 130, 200, 0.2); }
+.oi-result-badge.oi-skipped { background: rgba(160, 160, 80, 0.2); }
+.oi-result-badge.oi-failed  { background: rgba(200, 80, 80, 0.2); }
+
+.oi-warnings {
+  margin-top: 0.5em;
+}
+.oi-warnings summary {
+  cursor: pointer;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+.oi-warnings ul {
+  margin: 0.3em 0 0 0;
+  padding-left: 1.3em;
+  font-size: 0.85em;
+}
+.oi-warnings li {
+  margin: 0.15em 0;
+  opacity: 0.9;
+}
+
+.oi-done-msg {
+  text-align: center;
+  font-weight: 600;
+  margin: 0.6em 0;
+  color: #4a8a4a;
+}
+
+/* =========================================================================
+ * Rendered content classes (used inside JournalEntry pages)
+ * ========================================================================= */
+
+/* Frontmatter header */
+.oi-subtitle {
+  margin: 0 0 0.6em 0;
+  font-size: 1.05em;
+  opacity: 0.85;
+}
+.oi-aliases {
+  margin: 0 0 0.4em 0;
+  font-size: 0.85em;
+  opacity: 0.75;
+}
+.oi-aliases-label {
+  font-weight: 600;
+}
+
+/* Wikilinks */
+.oi-wikilink {
+  color: #2872c8;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.oi-broken-link {
+  color: #b04848;
+  background: rgba(180, 60, 60, 0.08);
+  padding: 0 0.3em;
+  border-radius: 2px;
+  border: 1px dashed rgba(180, 60, 60, 0.4);
+  font-style: italic;
+}
+.oi-broken-image {
+  display: inline-block;
+  color: #a06030;
+  background: rgba(200, 130, 60, 0.1);
+  padding: 0.2em 0.5em;
+  border: 1px dashed rgba(200, 130, 60, 0.5);
+  border-radius: 2px;
+  font-style: italic;
+  font-size: 0.85em;
+}
+
+/* Callouts */
+.oi-callout {
+  margin: 0.7em 0;
+  padding: 0.6em 0.9em;
+  border-left: 4px solid #888;
+  background: rgba(120, 120, 120, 0.08);
+  border-radius: 0 4px 4px 0;
+}
+.oi-callout > .oi-callout-title {
+  font-weight: 600;
+  margin: 0 0 0.3em 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4em;
+}
+.oi-callout > p:last-child { margin-bottom: 0; }
+
+.oi-callout-note     { border-color: #4f8ad6; background: rgba(80, 140, 220, 0.08); }
+.oi-callout-abstract { border-color: #4fb3c6; background: rgba(80, 180, 200, 0.08); }
+.oi-callout-summary  { border-color: #4fb3c6; background: rgba(80, 180, 200, 0.08); }
+.oi-callout-info     { border-color: #4f8ad6; background: rgba(80, 140, 220, 0.08); }
+.oi-callout-tip      { border-color: #3aa37a; background: rgba(60, 170, 130, 0.08); }
+.oi-callout-hint     { border-color: #3aa37a; background: rgba(60, 170, 130, 0.08); }
+.oi-callout-important{ border-color: #3aa37a; background: rgba(60, 170, 130, 0.08); }
+.oi-callout-success  { border-color: #3aa37a; background: rgba(60, 170, 130, 0.08); }
+.oi-callout-check    { border-color: #3aa37a; background: rgba(60, 170, 130, 0.08); }
+.oi-callout-done     { border-color: #3aa37a; background: rgba(60, 170, 130, 0.08); }
+.oi-callout-question { border-color: #d4a13c; background: rgba(220, 170, 60, 0.10); }
+.oi-callout-help     { border-color: #d4a13c; background: rgba(220, 170, 60, 0.10); }
+.oi-callout-faq      { border-color: #d4a13c; background: rgba(220, 170, 60, 0.10); }
+.oi-callout-warning  { border-color: #d4a13c; background: rgba(220, 170, 60, 0.10); }
+.oi-callout-caution  { border-color: #d4a13c; background: rgba(220, 170, 60, 0.10); }
+.oi-callout-attention{ border-color: #d4a13c; background: rgba(220, 170, 60, 0.10); }
+.oi-callout-failure  { border-color: #d44a3c; background: rgba(220, 80, 60, 0.10); }
+.oi-callout-fail     { border-color: #d44a3c; background: rgba(220, 80, 60, 0.10); }
+.oi-callout-missing  { border-color: #d44a3c; background: rgba(220, 80, 60, 0.10); }
+.oi-callout-danger   { border-color: #b03030; background: rgba(180, 50, 50, 0.12); }
+.oi-callout-error    { border-color: #b03030; background: rgba(180, 50, 50, 0.12); }
+.oi-callout-bug      { border-color: #b03030; background: rgba(180, 50, 50, 0.12); }
+.oi-callout-quote    { border-color: #888;    background: rgba(120, 120, 120, 0.08); }
+.oi-callout-cite     { border-color: #888;    background: rgba(120, 120, 120, 0.08); }
+.oi-callout-example  { border-color: #8a4fc6; background: rgba(140, 80, 200, 0.08); }
+.oi-callout-todo     { border-color: #4f8ad6; background: rgba(80, 140, 220, 0.06); }
+
+/* Dataview tables */
+.oi-dataview {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.5em 0;
+  font-size: 0.95em;
+}
+.oi-dataview thead th {
+  background: rgba(0, 0, 0, 0.10);
+  text-align: left;
+  padding: 0.4em 0.6em;
+  border-bottom: 2px solid var(--color-border-light-2, #888);
+  font-weight: 600;
+}
+.oi-dataview tbody td {
+  padding: 0.35em 0.6em;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  vertical-align: top;
+}
+.oi-dataview tbody tr:nth-child(odd) td {
+  background: rgba(0, 0, 0, 0.03);
+}
+.oi-dataview-error {
+  background: rgba(180, 50, 50, 0.10);
+  border-left: 4px solid #b03030;
+  padding: 0.6em 0.9em;
+  font-family: monospace;
+  font-size: 0.9em;
+  color: #6a1818;
+  border-radius: 0 4px 4px 0;
+  white-space: pre-wrap;
+}
+
+/* Collapsible callout via <details> */
+details.oi-callout > summary.oi-callout-title {
+  list-style: none;
+  cursor: pointer;
+}
+details.oi-callout > summary.oi-callout-title::-webkit-details-marker { display: none; }
+details.oi-callout > summary.oi-callout-title::before {
+  content: "▶";
+  font-size: 0.8em;
+  margin-right: 0.4em;
+  transition: transform 0.15s;
+  display: inline-block;
+}
+details.oi-callout[open] > summary.oi-callout-title::before {
+  transform: rotate(90deg);
+}
